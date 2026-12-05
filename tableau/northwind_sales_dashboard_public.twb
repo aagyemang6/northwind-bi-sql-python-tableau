@@ -1,0 +1,317 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20243.24.1010.1014                               -->
+<workbook original-version='18.1' source-build='2024.3.0 (20243.24.1010.1014)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='northwind_sales' inline='true' name='federated.0nwsales7public1dashb0ard2026' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='northwind_sales' name='textscan.0nwsalescsv0connect10n2026x'>
+            <connection class='textscan' directory='data' filename='northwind_sales.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0nwsalescsv0connect10n2026x' name='northwind_sales.csv' table='[northwind_sales#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','><column datatype='integer' name='Order ID' ordinal='0' /><column datatype='date' name='Order Date' ordinal='1' /><column datatype='date' name='Required Date' ordinal='2' /><column datatype='date' name='Shipped Date' ordinal='3' /><column datatype='real' name='Freight' ordinal='4' /><column datatype='string' name='Ship City' ordinal='5' /><column datatype='string' name='Ship Country' ordinal='6' /><column datatype='string' name='Customer ID' ordinal='7' /><column datatype='string' name='Customer Name' ordinal='8' /><column datatype='string' name='Customer City' ordinal='9' /><column datatype='string' name='Customer Country' ordinal='10' /><column datatype='integer' name='Employee ID' ordinal='11' /><column datatype='string' name='Employee Name' ordinal='12' /><column datatype='string' name='Employee Title' ordinal='13' /><column datatype='integer' name='Product ID' ordinal='14' /><column datatype='string' name='Product Name' ordinal='15' /><column datatype='string' name='Category' ordinal='16' /><column datatype='string' name='Supplier Name' ordinal='17' /><column datatype='real' name='Unit Price' ordinal='18' /><column datatype='integer' name='Quantity' ordinal='19' /><column datatype='real' name='Discount' ordinal='20' /><column datatype='real' name='Net Sales' ordinal='21' /></columns>
+        </relation>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='northwind_sales.csv' datatype='table' name='[__tableau_internal_object_id__].[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]' role='measure' type='quantitative' />
+      <column caption='Order ID' datatype='integer' name='[Order ID]' role='dimension' type='nominal' /><column caption='Order Date' datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column caption='Required Date' datatype='date' name='[Required Date]' role='dimension' type='ordinal' /><column caption='Shipped Date' datatype='date' name='[Shipped Date]' role='dimension' type='ordinal' /><column caption='Freight' datatype='real' name='[Freight]' role='measure' type='quantitative' /><column caption='Ship City' datatype='string' name='[Ship City]' role='dimension' type='nominal' /><column caption='Ship Country' datatype='string' name='[Ship Country]' role='dimension' type='nominal' /><column caption='Customer ID' datatype='string' name='[Customer ID]' role='dimension' type='nominal' /><column caption='Customer' datatype='string' name='[Customer Name]' role='dimension' type='nominal' /><column caption='Customer City' datatype='string' name='[Customer City]' role='dimension' type='nominal' /><column caption='Country' datatype='string' name='[Customer Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' /><column caption='Employee ID' datatype='integer' name='[Employee ID]' role='dimension' type='nominal' /><column caption='Employee' datatype='string' name='[Employee Name]' role='dimension' type='nominal' /><column caption='Employee Title' datatype='string' name='[Employee Title]' role='dimension' type='nominal' /><column caption='Product ID' datatype='integer' name='[Product ID]' role='dimension' type='nominal' /><column caption='Product Name' datatype='string' name='[Product Name]' role='dimension' type='nominal' /><column caption='Category' datatype='string' name='[Category]' role='dimension' type='nominal' /><column caption='Supplier Name' datatype='string' name='[Supplier Name]' role='dimension' type='nominal' /><column caption='Unit Price' datatype='real' name='[Unit Price]' role='measure' type='quantitative' /><column caption='Quantity' datatype='integer' name='[Quantity]' role='measure' type='quantitative' /><column caption='Discount' datatype='real' name='[Discount]' role='measure' type='quantitative' /><column caption='Net Sales' datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column caption='Net Sales ($)' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_101]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales])' /></column><column caption='Orders' datatype='real' default-format='n#,##0;-#,##0' name='[Calculation_102]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Order ID])' /></column><column caption='Customers' datatype='real' default-format='n#,##0;-#,##0' name='[Calculation_103]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column><column caption='Average Order Value' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_104]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales]) / COUNTD([Order ID])' /></column>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='data/northwind_sales.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/04/2026 09:00:00 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records><metadata-record class='column'><remote-name>Order ID</remote-name><remote-type>20</remote-type><local-name>[Order ID]</local-name><parent-name>[Extract]</parent-name><remote-alias>Order ID</remote-alias><ordinal>0</ordinal><family>northwind_sales.csv</family><local-type>integer</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Order Date</remote-name><remote-type>133</remote-type><local-name>[Order Date]</local-name><parent-name>[Extract]</parent-name><remote-alias>Order Date</remote-alias><ordinal>1</ordinal><family>northwind_sales.csv</family><local-type>date</local-type><aggregation>Year</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Required Date</remote-name><remote-type>133</remote-type><local-name>[Required Date]</local-name><parent-name>[Extract]</parent-name><remote-alias>Required Date</remote-alias><ordinal>2</ordinal><family>northwind_sales.csv</family><local-type>date</local-type><aggregation>Year</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Shipped Date</remote-name><remote-type>133</remote-type><local-name>[Shipped Date]</local-name><parent-name>[Extract]</parent-name><remote-alias>Shipped Date</remote-alias><ordinal>3</ordinal><family>northwind_sales.csv</family><local-type>date</local-type><aggregation>Year</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Freight</remote-name><remote-type>5</remote-type><local-name>[Freight]</local-name><parent-name>[Extract]</parent-name><remote-alias>Freight</remote-alias><ordinal>4</ordinal><family>northwind_sales.csv</family><local-type>real</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Ship City</remote-name><remote-type>129</remote-type><local-name>[Ship City]</local-name><parent-name>[Extract]</parent-name><remote-alias>Ship City</remote-alias><ordinal>5</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Ship Country</remote-name><remote-type>129</remote-type><local-name>[Ship Country]</local-name><parent-name>[Extract]</parent-name><remote-alias>Ship Country</remote-alias><ordinal>6</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Customer ID</remote-name><remote-type>129</remote-type><local-name>[Customer ID]</local-name><parent-name>[Extract]</parent-name><remote-alias>Customer ID</remote-alias><ordinal>7</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Customer Name</remote-name><remote-type>129</remote-type><local-name>[Customer Name]</local-name><parent-name>[Extract]</parent-name><remote-alias>Customer Name</remote-alias><ordinal>8</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Customer City</remote-name><remote-type>129</remote-type><local-name>[Customer City]</local-name><parent-name>[Extract]</parent-name><remote-alias>Customer City</remote-alias><ordinal>9</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Customer Country</remote-name><remote-type>129</remote-type><local-name>[Customer Country]</local-name><parent-name>[Extract]</parent-name><remote-alias>Customer Country</remote-alias><ordinal>10</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Employee ID</remote-name><remote-type>20</remote-type><local-name>[Employee ID]</local-name><parent-name>[Extract]</parent-name><remote-alias>Employee ID</remote-alias><ordinal>11</ordinal><family>northwind_sales.csv</family><local-type>integer</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Employee Name</remote-name><remote-type>129</remote-type><local-name>[Employee Name]</local-name><parent-name>[Extract]</parent-name><remote-alias>Employee Name</remote-alias><ordinal>12</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Employee Title</remote-name><remote-type>129</remote-type><local-name>[Employee Title]</local-name><parent-name>[Extract]</parent-name><remote-alias>Employee Title</remote-alias><ordinal>13</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Product ID</remote-name><remote-type>20</remote-type><local-name>[Product ID]</local-name><parent-name>[Extract]</parent-name><remote-alias>Product ID</remote-alias><ordinal>14</ordinal><family>northwind_sales.csv</family><local-type>integer</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Product Name</remote-name><remote-type>129</remote-type><local-name>[Product Name]</local-name><parent-name>[Extract]</parent-name><remote-alias>Product Name</remote-alias><ordinal>15</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Category</remote-name><remote-type>129</remote-type><local-name>[Category]</local-name><parent-name>[Extract]</parent-name><remote-alias>Category</remote-alias><ordinal>16</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Supplier Name</remote-name><remote-type>129</remote-type><local-name>[Supplier Name]</local-name><parent-name>[Extract]</parent-name><remote-alias>Supplier Name</remote-alias><ordinal>17</ordinal><family>northwind_sales.csv</family><local-type>string</local-type><aggregation>Count</aggregation><contains-null>true</contains-null><collation flag='0' name='LEN_RUS' /><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Unit Price</remote-name><remote-type>5</remote-type><local-name>[Unit Price]</local-name><parent-name>[Extract]</parent-name><remote-alias>Unit Price</remote-alias><ordinal>18</ordinal><family>northwind_sales.csv</family><local-type>real</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Quantity</remote-name><remote-type>20</remote-type><local-name>[Quantity]</local-name><parent-name>[Extract]</parent-name><remote-alias>Quantity</remote-alias><ordinal>19</ordinal><family>northwind_sales.csv</family><local-type>integer</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Discount</remote-name><remote-type>5</remote-type><local-name>[Discount]</local-name><parent-name>[Extract]</parent-name><remote-alias>Discount</remote-alias><ordinal>20</ordinal><family>northwind_sales.csv</family><local-type>real</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record><metadata-record class='column'><remote-name>Net Sales</remote-name><remote-type>5</remote-type><local-name>[Net Sales]</local-name><parent-name>[Extract]</parent-name><remote-alias>Net Sales</remote-alias><ordinal>21</ordinal><family>northwind_sales.csv</family><local-type>real</local-type><aggregation>Sum</aggregation><contains-null>true</contains-null><object-id>[northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9]</object-id></metadata-record></metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <object-graph>
+        <objects>
+          <object caption='northwind_sales.csv' id='northwind_sales.csv_5A1B2C3D4E5F40718293A4B5C6D7E8F9'>
+            <properties context=''>
+              <relation connection='textscan.0nwsalescsv0connect10n2026x' name='northwind_sales.csv' table='[northwind_sales#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','><column datatype='integer' name='Order ID' ordinal='0' /><column datatype='date' name='Order Date' ordinal='1' /><column datatype='date' name='Required Date' ordinal='2' /><column datatype='date' name='Shipped Date' ordinal='3' /><column datatype='real' name='Freight' ordinal='4' /><column datatype='string' name='Ship City' ordinal='5' /><column datatype='string' name='Ship Country' ordinal='6' /><column datatype='string' name='Customer ID' ordinal='7' /><column datatype='string' name='Customer Name' ordinal='8' /><column datatype='string' name='Customer City' ordinal='9' /><column datatype='string' name='Customer Country' ordinal='10' /><column datatype='integer' name='Employee ID' ordinal='11' /><column datatype='string' name='Employee Name' ordinal='12' /><column datatype='string' name='Employee Title' ordinal='13' /><column datatype='integer' name='Product ID' ordinal='14' /><column datatype='string' name='Product Name' ordinal='15' /><column datatype='string' name='Category' ordinal='16' /><column datatype='string' name='Supplier Name' ordinal='17' /><column datatype='real' name='Unit Price' ordinal='18' /><column datatype='integer' name='Quantity' ordinal='19' /><column datatype='real' name='Discount' ordinal='20' /><column datatype='real' name='Net Sales' ordinal='21' /></columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <actions>
+    <action caption='Click to filter' name='[Action1_ClickFilter]'>
+      <activation auto-clear='true' type='on-select' />
+      <source dashboard='Northwind Sales Dashboard' type='sheet'>
+        <exclude-sheet name='KPI Sales' /><exclude-sheet name='KPI Orders' /><exclude-sheet name='KPI Customers' /><exclude-sheet name='KPI AOV' /><exclude-sheet name='Monthly Sales' /><exclude-sheet name='By Customer' />
+      </source>
+      <command command='tsc:tsl-filter'>
+        <param name='special-fields' value='all' />
+        <param name='target' value='Northwind Sales Dashboard' />
+      </command>
+    </action>
+  </actions>
+  <worksheets>
+    <worksheet name='KPI Sales'>
+      
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Net Sales ($)' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_101]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='integer' name='[Order ID]' role='dimension' type='nominal' /><column datatype='string' name='[Customer ID]' role='dimension' type='nominal' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' /></encodings>
+            <customized-label><formatted-text><run fontname='Tableau Bold' fontsize='26' fontcolor='#1d3461'><![CDATA[<[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]>]]></run><run>Æ&#10;</run><run fontcolor='#5b6270' fontsize='11'>net sales</run></formatted-text></customized-label>
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{8E88796C-E182-4144-8CD0-19F204B704C8}' />
+    </worksheet>
+    <worksheet name='KPI Orders'>
+      
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Orders' datatype='real' default-format='n#,##0;-#,##0' name='[Calculation_102]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Order ID])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='integer' name='[Order ID]' role='dimension' type='nominal' /><column datatype='string' name='[Customer ID]' role='dimension' type='nominal' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_102]' derivation='User' name='[usr:Calculation_102:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_102:qk]' /></encodings>
+            <customized-label><formatted-text><run fontname='Tableau Bold' fontsize='26' fontcolor='#1d3461'><![CDATA[<[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_102:qk]>]]></run><run>Æ&#10;</run><run fontcolor='#5b6270' fontsize='11'>orders</run></formatted-text></customized-label>
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{9473878A-13A0-41C3-9A03-C5257172E31A}' />
+    </worksheet>
+    <worksheet name='KPI Customers'>
+      
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Customers' datatype='real' default-format='n#,##0;-#,##0' name='[Calculation_103]' role='measure' type='quantitative'><calculation class='tableau' formula='COUNTD([Customer ID])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='integer' name='[Order ID]' role='dimension' type='nominal' /><column datatype='string' name='[Customer ID]' role='dimension' type='nominal' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_103]' derivation='User' name='[usr:Calculation_103:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_103:qk]' /></encodings>
+            <customized-label><formatted-text><run fontname='Tableau Bold' fontsize='26' fontcolor='#1d3461'><![CDATA[<[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_103:qk]>]]></run><run>Æ&#10;</run><run fontcolor='#5b6270' fontsize='11'>customers</run></formatted-text></customized-label>
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{286141C4-79DC-45F9-910D-8D1F8B45FD08}' />
+    </worksheet>
+    <worksheet name='KPI AOV'>
+      
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Average Order Value' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_104]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales]) / COUNTD([Order ID])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='integer' name='[Order ID]' role='dimension' type='nominal' /><column datatype='string' name='[Customer ID]' role='dimension' type='nominal' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_104]' derivation='User' name='[usr:Calculation_104:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Text' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_104:qk]' /></encodings>
+            <customized-label><formatted-text><run fontname='Tableau Bold' fontsize='26' fontcolor='#1d3461'><![CDATA[<[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_104:qk]>]]></run><run>Æ&#10;</run><run fontcolor='#5b6270' fontsize='11'>average order value</run></formatted-text></customized-label>
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows></rows>
+        <cols></cols>
+      </table>
+      <simple-id uuid='{111DBB0E-B395-4793-A573-105083C1D45B}' />
+    </worksheet>
+    <worksheet name='Monthly Sales'>
+      <layout-options><title><formatted-text><run fontname='Tableau Bold' fontsize='11'>Net sales by month</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Net Sales ($)' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_101]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /><column-instance column='[Order Date]' derivation='Month-Trunc' name='[tmn:Order Date:qk]' pivot='key' type='quantitative' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Area' />
+            <encodings><tooltip column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' /></encodings>
+            
+            <style><style-rule element='mark'><format attr='mark-color' value='#1d3461' /><format attr='mark-transparency' value='200' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]</rows>
+        <cols>[federated.0nwsales7public1dashb0ard2026].[tmn:Order Date:qk]</cols>
+      </table>
+      <simple-id uuid='{9DA2528C-380F-4AB0-ABA2-4687AB4BF158}' />
+    </worksheet>
+    <worksheet name='By Country'>
+      <layout-options><title><formatted-text><run fontname='Tableau Bold' fontsize='11'>Net sales by customer country</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Net Sales ($)' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_101]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /><column datatype='string' name='[Customer Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' /><column-instance column='[Customer Country]' derivation='None' name='[none:Customer Country:nk]' pivot='key' type='nominal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          <sort class='computed' column='[federated.0nwsales7public1dashb0ard2026].[none:Customer Country:nk]' direction='DESC' using='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' />
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' /></encodings>
+            
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /><format attr='mark-color' value='#1d3461' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.0nwsales7public1dashb0ard2026].[none:Customer Country:nk]</rows>
+        <cols>[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]</cols>
+      </table>
+      <simple-id uuid='{131FEF0B-A140-4204-A77A-4FA2ADED1DAD}' />
+    </worksheet>
+    <worksheet name='By Category'>
+      <layout-options><title><formatted-text><run fontname='Tableau Bold' fontsize='11'>Net sales by product category</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Net Sales ($)' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_101]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /><column datatype='string' name='[Category]' role='dimension' type='nominal' /><column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          <sort class='computed' column='[federated.0nwsales7public1dashb0ard2026].[none:Category:nk]' direction='DESC' using='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' />
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' /></encodings>
+            
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /><format attr='mark-color' value='#1d3461' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.0nwsales7public1dashb0ard2026].[none:Category:nk]</rows>
+        <cols>[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]</cols>
+      </table>
+      <simple-id uuid='{5A5E66D8-9AEB-49E1-8A3C-71C7DF7CB4D3}' />
+    </worksheet>
+    <worksheet name='By Employee'>
+      <layout-options><title><formatted-text><run fontname='Tableau Bold' fontsize='11'>Net sales by employee</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Net Sales ($)' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_101]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /><column datatype='string' name='[Employee Name]' role='dimension' type='nominal' /><column-instance column='[Employee Name]' derivation='None' name='[none:Employee Name:nk]' pivot='key' type='nominal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          <sort class='computed' column='[federated.0nwsales7public1dashb0ard2026].[none:Employee Name:nk]' direction='DESC' using='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' />
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' /></encodings>
+            
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /><format attr='mark-color' value='#1d3461' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.0nwsales7public1dashb0ard2026].[none:Employee Name:nk]</rows>
+        <cols>[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]</cols>
+      </table>
+      <simple-id uuid='{AE537F52-021C-455E-B72D-B30926DE414F}' />
+    </worksheet>
+    <worksheet name='By Customer'>
+      <layout-options><title><formatted-text><run fontname='Tableau Bold' fontsize='11'>Customers ranked by net sales (scroll for more)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+          <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column caption='Net Sales ($)' datatype='real' default-format='c&quot;$&quot;#,##0;-&quot;$&quot;#,##0' name='[Calculation_101]' role='measure' type='quantitative'><calculation class='tableau' formula='SUM([Net Sales])' /></column><column datatype='real' name='[Net Sales]' role='measure' type='quantitative' /><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Calculation_101]' derivation='User' name='[usr:Calculation_101:qk]' pivot='key' type='quantitative' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /><column datatype='string' name='[Customer Name]' role='dimension' type='nominal' /><column-instance column='[Customer Name]' derivation='None' name='[none:Customer Name:nk]' pivot='key' type='nominal' /></datasource-dependencies>
+          <filter class='categorical' column='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' filter-group='51'><groupfilter function='level-members' level='[yr:Order Date:ok]' user:ui-enumeration='all' user:ui-marker='enumerate' /></filter>
+          <sort class='computed' column='[federated.0nwsales7public1dashb0ard2026].[none:Customer Name:nk]' direction='DESC' using='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' />
+          <slices><column>[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]</column></slices>
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><text column='[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]' /></encodings>
+            
+            <style><style-rule element='mark'><format attr='mark-labels-show' value='true' /><format attr='mark-labels-cull' value='true' /><format attr='mark-color' value='#1d3461' /></style-rule></style>
+          </pane>
+        </panes>
+        <rows>[federated.0nwsales7public1dashb0ard2026].[none:Customer Name:nk]</rows>
+        <cols>[federated.0nwsales7public1dashb0ard2026].[usr:Calculation_101:qk]</cols>
+      </table>
+      <simple-id uuid='{77BAAB0B-AEA3-4E52-A491-63FA7069F012}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name='Northwind Sales Dashboard'>
+      <style />
+      <size maxheight='1160' maxwidth='1200' minheight='1160' minwidth='1200' />
+      <datasources><datasource caption='northwind_sales' name='federated.0nwsales7public1dashb0ard2026' /></datasources>
+      <datasource-dependencies datasource='federated.0nwsales7public1dashb0ard2026'><column datatype='date' name='[Order Date]' role='dimension' type='ordinal' /><column-instance column='[Order Date]' derivation='Year' name='[yr:Order Date:ok]' pivot='key' type='ordinal' /></datasource-dependencies>
+      <zones><zone h='100000' id='2' type-v2='layout-basic' w='100000' x='0' y='0'><zone h='100000' id='3' param='vert' type-v2='layout-flow' w='100000' x='0' y='0'><zone fixed-size='80' is-fixed='true' h='6896' id='101' type-v2='text' w='100000' x='0' y='0'><formatted-text><run fontname='Tableau Bold' fontsize='18' fontcolor='#1d3461'>Northwind Traders: who buys, what sells, and who sells it</run><run>Æ&#10;</run><run fontcolor='#5b6270' fontsize='10'>Net sales (unit price × quantity × (1 − discount)), July 1996 to May 1998. Click a country, category or employee bar to filter the other charts; pick years with the Year filter.</run></formatted-text></zone><zone fixed-size='100' is-fixed='true' h='8620' id='107' param='horz' type-v2='layout-flow' w='100000' x='0' y='6896'><zone fixed-size='240' is-fixed='true' h='8620' id='102' name='KPI Sales' show-title='false' w='20000' x='0' y='6896' /><zone fixed-size='240' is-fixed='true' h='8620' id='103' name='KPI Orders' show-title='false' w='20000' x='20000' y='6896' /><zone fixed-size='240' is-fixed='true' h='8620' id='104' name='KPI Customers' show-title='false' w='20000' x='40000' y='6896' /><zone fixed-size='240' is-fixed='true' h='8620' id='105' name='KPI AOV' show-title='false' w='20000' x='60000' y='6896' /><zone fixed-size='240' is-fixed='true' h='8620' id='106' mode='checkdropdown' name='Monthly Sales' param='[federated.0nwsales7public1dashb0ard2026].[yr:Order Date:ok]' type-v2='filter' w='20000' x='80000' y='6896' /></zone><zone fixed-size='210' is-fixed='true' h='18103' id='108' param='horz' type-v2='layout-flow' w='100000' x='0' y='15517'><zone fixed-size='1200' is-fixed='true' h='18103' id='109' name='Monthly Sales' w='100000' x='0' y='15517' /></zone><zone fixed-size='420' is-fixed='true' h='36206' id='110' param='horz' type-v2='layout-flow' w='100000' x='0' y='33620'><zone fixed-size='600' is-fixed='true' h='36206' id='111' name='By Country' w='50000' x='0' y='33620' /><zone fixed-size='600' is-fixed='true' h='36206' id='112' name='By Category' w='50000' x='50000' y='33620' /></zone><zone fixed-size='310' is-fixed='true' h='26724' id='113' param='horz' type-v2='layout-flow' w='100000' x='0' y='69827'><zone fixed-size='600' is-fixed='true' h='26724' id='114' name='By Employee' w='50000' x='0' y='69827' /><zone fixed-size='600' is-fixed='true' h='26724' id='115' name='By Customer' w='50000' x='50000' y='69827' /></zone><zone fixed-size='40' is-fixed='true' h='3448' id='116' type-v2='text' w='100000' x='0' y='96551'><formatted-text><run fontcolor='#5b6270' fontsize='9'>Data: Microsoft Northwind sample database (2,155 order lines, 830 orders). July 1996 and May 1998 are partial months. Built by Anthony Agyemang. SQL, Python and method: github.com/aagyemang6/northwind-bi-sql-python-tableau</run></formatted-text></zone></zone></zone></zones>
+      <simple-id uuid='{1AFD1DB7-8299-42F0-9B47-45F128ED7A6F}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'><window class='worksheet' name='KPI Sales'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{954E35C9-6603-49A9-8F17-B7FE814E06E3}' /></window><window class='worksheet' name='KPI Orders'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{B3A774C0-216E-4654-9871-743CB7FA3BDF}' /></window><window class='worksheet' name='KPI Customers'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{FFFB417C-90C5-4E2A-B68C-355510B54ACB}' /></window><window class='worksheet' name='KPI AOV'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{70D0E2B0-560F-445C-8F76-EDBFD33FC3F6}' /></window><window class='worksheet' name='Monthly Sales'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{18D254A2-7D36-4A52-BAE8-7A8BB2D1C764}' /></window><window class='worksheet' name='By Country'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{1D43C59B-19DB-4C48-A507-7D1C64C2EF47}' /></window><window class='worksheet' name='By Category'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{E7971E47-3D42-4C8E-A003-0BEE6C1D820E}' /></window><window class='worksheet' name='By Employee'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{917C217C-111D-4065-A198-53409AEF49DC}' /></window><window class='worksheet' name='By Customer'><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge><edge name='top'><strip size='2147483647'><card type='columns' /></strip><strip size='2147483647'><card type='rows' /></strip><strip size='31'><card type='title' /></strip></edge></cards><simple-id uuid='{6E7C200E-A8D3-4ADE-8318-633DFD33DF7B}' /></window><window class='dashboard' maximized='true' name='Northwind Sales Dashboard'><viewpoints><viewpoint name='KPI Sales'><zoom type='entire-view' /></viewpoint><viewpoint name='KPI Orders'><zoom type='entire-view' /></viewpoint><viewpoint name='KPI Customers'><zoom type='entire-view' /></viewpoint><viewpoint name='KPI AOV'><zoom type='entire-view' /></viewpoint><viewpoint name='Monthly Sales'><zoom type='entire-view' /></viewpoint><viewpoint name='By Country'><zoom type='entire-view' /></viewpoint><viewpoint name='By Category'><zoom type='entire-view' /></viewpoint><viewpoint name='By Employee'><zoom type='entire-view' /></viewpoint><viewpoint name='By Customer'><zoom type='fit-width' /></viewpoint></viewpoints><active id='-1' /><simple-id uuid='{F8310B53-99EF-4D33-838E-8E7ABDC96620}' /></window></windows>
+</workbook>

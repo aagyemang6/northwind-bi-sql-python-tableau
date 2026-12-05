@@ -4,6 +4,8 @@ Three short business intelligence exercises I completed for a BI developer take-
 
 The SQL and Tableau work runs on **Northwind**, Microsoft's public sample database of a small trading company's orders, customers, employees and products.
 
+**Live dashboard:** [Northwind Sales Dashboard on Tableau Public](https://public.tableau.com/app/profile/anthony.agyemang/viz/northwind_sales_dashboard_public/NorthwindSalesDashboard)
+
 ## 1. SQL: ranking employees by monthly net sales
 
 **The task:** write a stored procedure that, for a given year and month and a minimum sales threshold, returns each qualifying employee's total net sales and order count, ranked from highest to lowest.
@@ -52,6 +54,23 @@ The input here, [python_json_transform_data.json](python/python_json_transform_d
 
 To open the workbook you need Tableau Desktop and a SQL Server instance with Northwind and the view above installed.
 
+### Public version on Tableau Public
+
+**[View the live dashboard](https://public.tableau.com/app/profile/anthony.agyemang/viz/northwind_sales_dashboard_public/NorthwindSalesDashboard)**
+
+Tableau Public can't connect to SQL Server, so the public dashboard reads a CSV file instead:
+
+- [python/export_for_tableau_public.py](python/export_for_tableau_public.py) reads the INSERT statements in Microsoft's `instnwnd.sql` install script, loads them into an in-memory SQLite database, runs the same query as `TableauDataSource.sql`, and writes one row per order line to [tableau/data/northwind_sales.csv](tableau/data/northwind_sales.csv). It uses only the standard library and doesn't need SQL Server.
+- [tableau/northwind_sales_dashboard_public.twb](tableau/northwind_sales_dashboard_public.twb) is the published workbook. It shows net sales, orders, customers and average order value; net sales by month; and net sales by country, product category, employee and customer. It has a year filter, and clicking a country, category or employee bar filters the other charts.
+
+The CSV has 2,155 order lines (830 orders, July 1996 to May 1998) totalling $1,265,793.15 in net sales. It matches the stored procedure's test results, for example Nancy Davolio's $24,827.45 across 11 orders in March 1998.
+
+Rebuild the CSV:
+
+```bash
+python python/export_for_tableau_public.py path/to/instnwnd.sql
+```
+
 ## Run the SQL yourself
 
 1. Install SQL Server (the free Developer or Express edition works).
@@ -66,4 +85,4 @@ To open the workbook you need Tableau Desktop and a SQL Server instance with Nor
 
 ## Tools
 
-SQL Server (T-SQL), Python 3, Tableau Desktop.
+SQL Server (T-SQL), Python 3, SQLite, Tableau Desktop, Tableau Public.
