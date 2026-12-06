@@ -1,6 +1,7 @@
 import json
 import csv
 import os
+import sys
 
 def transform_json_to_csv(input_file, output_file):
     """
@@ -39,7 +40,7 @@ def transform_json_to_csv(input_file, output_file):
     rows = []
     
     try:
-        with open(input_file, 'r') as f:
+        with open(input_file, 'r', encoding='utf-8') as f:
             data = json.load(f)
             
         customers = data.get('customers', [])
@@ -84,7 +85,9 @@ def transform_json_to_csv(input_file, output_file):
         print(f"Successfully transformed {len(rows)} records to {output_file}")
             
     except Exception as e:
-        print(f"Error processing file: {e}")
+        # Exit with a non-zero status so a scheduler or CI job sees the failure.
+        print(f"Error processing file: {e}", file=sys.stderr)
+        sys.exit(1)
 
 if __name__ == "__main__":
     current_dir = os.path.dirname(os.path.abspath(__file__))

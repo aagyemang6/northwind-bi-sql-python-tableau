@@ -19,6 +19,8 @@ SELECT
     o.OrderDate,
     o.RequiredDate,
     o.ShippedDate,
+    -- Freight is charged per order but repeats on every order line here.
+    -- Never SUM it across lines: aggregate per order first (for example MIN per OrderID).
     o.Freight,
     o.ShipCity,
     o.ShipCountry,
