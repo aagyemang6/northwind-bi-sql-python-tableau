@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Every Python script compiles
+        run: python -m py_compile python/*.py
+
+      - name: JSON transform reproduces its committed output
+        run: |
+          python python/python_json_transform.py
+          git diff --exit-code python/python_json_transform_output.csv
+
+      - name: Dashboard CSV has the published totals
+        run: |
+          python - <<'PY'
+          import csv
+          rows = list(csv.DictReader(open("tableau/data/northwind_sales.csv", encoding="utf-8")))
+          orders = {r["Order ID"] for r in rows}
+          total = round(sum(float(r["Net Sales"]) for r in rows), 2)
+          print(len(rows), "order lines,", len(orders), "orders, $", total)
+          assert (len(rows), len(orders), total) == (2155, 830, 1265793.15)
+          PY
+
+      - name: Findings script reproduces FINDINGS.md
+        run: |
+          python python/business_findings.py | tee findings.txt
+          grep -F '| Top 3 | 25.2% |' findings.txt
+          grep -F '| Top 10 | 45.0% |' findings.txt
+          grep -F '| Mère Paillarde | $28,872 | 13 | 18 | 188 |' findings.txt
+          grep -F '| 14 days | 68 | 10.6% | 8 | 12 | 17.6% |' findings.txt
+          grep -F '| 28 days | 682 | 82.5% | 7 | 25 | 3.7% |' findings.txt
+          grep -F 'p < 0.0001' findings.txt
+          grep -F 'permutation p = 0.54' findings.txt
